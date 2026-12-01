@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-10-23",
+    "title": "Building the TransiT digital twin platform",
+    "summary": "Alongside the formal-methods work, I now contribute to the platform itself: data services, cloud deployment, authentication, and the Cesium explorer.",
+    "link": "projects.html",
+    "cta": "View projects"
+  },
+  {
     "date": "2026-08-15",
     "title": "Best Thesis Award at IISER Bhopal",
     "summary": "I won the Best Thesis Award for my PhD thesis at the 13th Convocation of IISER Bhopal.",
